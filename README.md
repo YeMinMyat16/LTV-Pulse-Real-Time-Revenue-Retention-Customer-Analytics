@@ -17,4 +17,10 @@ Built an end-to-end analytics suite to predict customer churn and Lifetime Value
 - **Feature Importance:** Identified Recency and Review Score as the primary drivers of customer attrition.
 
 ## Dashboard
-![Dashboard](dashboard/Screenshot%202026-04-25%20151657.png)
+
+### Interactive Power BI Dashboard
+- **File:** [LTV-Pulse Real-Time Revenue Retention & Customer Analytics.pbix](dashboard/LTV-Pulse%20Real-Time%20Revenue%20Retention%20&%20Customer%20Analytics.pbix)
+- Open in Power BI Desktop to explore real-time metrics, customer segmentation, and predictive insights.
+
+### Dashboard Screenshot
+![Dashboard Preview](dashboard/Screenshot%202026-04-28%20111831.png)
